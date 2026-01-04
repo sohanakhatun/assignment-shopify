@@ -1,0 +1,154 @@
+{{ 'glass-header.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'glass-header.js' | asset_url }}" defer="defer"></script>
+{% style %}
+  .glass-header.glass-header--scrolled .glass-header__logo,
+  .glass-header.glass-header--scrolled .glass-header__nav-link {
+    color: {{ section.settings.scrolled_state_text_color }};
+  }
+{% endstyle %}
+
+<header
+  class="
+    glass-header
+    color-{{ section.settings.color_scheme }}
+    {% if section.settings.sticky_enabled %}glass-header--sticky{% endif %}
+  "
+  data-blur="{{ section.settings.blur_intensity }}"
+  data-sticky="{{ section.settings.sticky_enabled }}"
+  role="banner">
+  <div class="glass-header__inner page-width">
+
+    <!-- LOGO -->
+    <a href="{{ routes.root_url }}" class="glass-header__logo">
+      {% if section.settings.logo != blank %}
+        {{ section.settings.logo
+ | image_url: width: section.settings.logo_width
+ | image_tag:
+ class: 'glass-header__logo-image glass-header__logo-image--default',
+ alt: shop.name
+        }}
+      {% endif %}
+
+      {% if section.settings.scrolled_logo != blank %}
+        {{ section.settings.scrolled_logo
+ | image_url: width: section.settings.logo_width
+ | image_tag:
+ class: 'glass-header__logo-image glass-header__logo-image--scrolled',
+ alt: shop.name
+        }}
+      {% endif %}
+
+      {% if section.settings.logo == blank %}
+        <span class="glass-header__logo-text">
+          {{ shop.name }}
+        </span>
+      {% endif %}
+    </a>
+    <div class="glass-header__right--content">
+      <a
+        href="{{ routes.cart_url }}"
+        class="header__icon header__icon--cart link focus-inset"
+        id="cart-icon-bubble">
+        {% if cart == empty %}
+          <span class="svg-wrapper">{{ 'icon-cart-empty.svg' | inline_asset_content }}</span>
+        {% else %}
+          <span class="svg-wrapper">{{ 'icon-cart.svg' | inline_asset_content }}</span>
+        {% endif %}
+        <span class="visually-hidden">{{ 'templates.cart.cart' | t }}</span>
+        {%- if cart != empty -%}
+          <div class="cart-count-bubble">
+            {%- if cart.item_count < 100 -%}
+              <span aria-hidden="true">{{ cart.item_count }}</span>
+            {%- endif -%}
+            <span class="visually-hidden">{{ 'sections.header.cart_count' | t: count: cart.item_count }}</span>
+          </div>
+        {%- endif -%}
+      </a>
+
+      <!-- HAMBURGER (mobile only) -->
+      <button
+        class="glass-header__menu-toggle"
+        aria-controls="glass-header-menu"
+        aria-expanded="false"
+        aria-label="{{ 'general.navigation' | t }}">
+        ☰
+      </button>
+
+      <!-- NAV -->
+      <nav
+        id="glass-header-menu"
+        class="glass-header__nav"
+        aria-label="{{ 'general.navigation' | t }}">
+        {% if section.settings.menu != blank %}
+          {% for link in linklists[section.settings.menu].links %}
+            <a href="{{ link.url }}" class="glass-header__nav-link">
+              {{ link.title }}
+            </a>
+          {% endfor %}
+        {% endif %}
+      </nav>
+    </div>
+
+  </div>
+
+</header>
+
+{% schema %}
+  {
+    "name": "t:sections.glass_header.name",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "t:sections.glass_header.settings.logo"
+      },
+      {
+        "type": "image_picker",
+        "id": "scrolled_logo",
+        "label": "t:sections.glass_header.settings.scrolled_logo"
+      },
+      {
+        "type": "range",
+        "id": "logo_width",
+        "label": "t:sections.glass_header.settings.logo_width",
+        "min": 20,
+        "max": 100,
+        "step": 2,
+        "unit": "px",
+        "default": 50
+      },
+      {
+        "type": "link_list",
+        "id": "menu",
+        "label": "t:sections.glass_header.settings.menu"
+      }, {
+        "type": "checkbox",
+        "id": "sticky_enabled",
+        "label": "t:sections.glass_header.settings.sticky_enabled",
+        "default": true
+      }, {
+        "type": "range",
+        "id": "blur_intensity",
+        "label": "t:sections.glass_header.settings.blur_intensity",
+        "min": 4,
+        "max": 30,
+        "step": 2,
+        "default": 12
+      }, {
+        "type": "color_scheme",
+        "id": "color_scheme",
+        "label": "t:sections.glass_header.settings.color_scheme",
+        "default": "background-1"
+      }, {
+        "type": "color",
+        "id": "scrolled_state_text_color",
+        "label": "t:sections.glass_header.settings.scrolled_state_text_color"
+      }
+    ],
+    "presets": [
+      {
+        "name": "t:sections.glass_header.presets.default"
+      }
+    ]
+  }
+{% endschema %}

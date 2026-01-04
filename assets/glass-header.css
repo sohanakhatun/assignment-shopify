@@ -1,0 +1,133 @@
+.glass-header {
+  position: relative;
+  width: 100%;
+  z-index: 20;
+  transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+  color: rgb(var(--color-foreground));
+}
+
+.glass-header--sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.glass-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid #0000003b;
+}
+
+.glass-header__right--content {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row-reverse;
+}
+
+.glass-header {
+  background-color: transparent;
+}
+
+@supports not (
+  (
+    backdrop-filter: blur(1px),
+  )
+) {
+  .glass-header--scrolled {
+    background-color: rgb(var(--color-background));
+  }
+}
+
+.glass-header--scrolled {
+  background-color: rgba(var(--color-background), 0.75);
+  backdrop-filter: blur(var(--blur));
+  -webkit-backdrop-filter: blur(var(--blur));
+  border-bottom: 1px solid rgba(var(--color-foreground), 0.12);
+}
+
+.glass-header__logo {
+  font-weight: 600;
+  color: rgb(var(--color-foreground));
+}
+
+.glass-header__logo-image {
+  display: block;
+}
+
+.glass-header__logo-image--scrolled {
+  display: none;
+}
+
+.glass-header.glass-header--scrolled .glass-header__logo-image--default {
+  display: none;
+}
+
+.glass-header.glass-header--scrolled .glass-header__logo-image--scrolled {
+  display: block;
+}
+
+.glass-header__nav-link {
+  margin-left: 24px;
+  text-decoration: none;
+  color: rgb(var(--color-foreground));
+  font-size: 14px;
+}
+
+.glass-header__nav-link:hover {
+  text-decoration: underline;
+}
+
+.glass-header__menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 22px;
+  cursor: pointer;
+  color: inherit;
+}
+
+@media (max-width: 749px) {
+  .glass-header__menu-toggle {
+    display: block;
+  }
+
+  .glass-header__right--content {
+    flex-direction: row;
+  }
+
+  .glass-header__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(var(--color-background), 0.95);
+    backdrop-filter: blur(var(--blur));
+    -webkit-backdrop-filter: blur(var(--blur));
+    display: none;
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .glass-header__nav.is-open {
+    display: flex;
+  }
+
+  .glass-header__nav-link {
+    padding: 12px 0;
+  }
+}
+
+@media (min-width: 750px) {
+  .glass-header__menu-toggle {
+    display: none;
+  }
+
+  .glass-header__nav {
+    display: flex;
+    gap: 24px;
+  }
+}

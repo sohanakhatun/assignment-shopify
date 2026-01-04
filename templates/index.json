@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "adaptive_feature_grid_FDHyeW": {
+      "type": "adaptive-feature-grid",
+      "blocks": {
+        "feature_bzgXgx": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/person-fishing-on-the-beach-is-silhouetted-at-sunset.jpg",
+            "image_alignment": "left",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 20,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 12,
+            "center_text": true
+          }
+        },
+        "feature_CUEaYp": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/welcome-to-my-business.jpg",
+            "image_alignment": "right",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 20,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 12,
+            "center_text": true
+          }
+        },
+        "feature_GyGLpC": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/welcome-to-my-business.jpg",
+            "image_alignment": "left",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 20,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 12,
+            "center_text": true
+          }
+        },
+        "feature_GVjP4t": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/beautiful-day-at-the-beach.jpg",
+            "image_alignment": "right",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 20,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 12,
+            "center_text": true
+          }
+        }
+      },
+      "block_order": [
+        "feature_bzgXgx",
+        "feature_CUEaYp",
+        "feature_GyGLpC",
+        "feature_GVjP4t"
+      ],
+      "name": "Adaptive Feature Grid",
+      "settings": {
+        "columns_desktop": 1,
+        "remove_gap": true,
+        "mobile_layout": "one",
+        "mobile_carousel": true,
+        "show_arrows": true,
+        "color_scheme": "scheme-2",
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 30,
+        "padding_top_mobile": 80,
+        "padding_bottom_mobile": 30
+      }
+    }
+  },
+  "order": [
+    "adaptive_feature_grid_FDHyeW"
+  ]
+}

@@ -1,0 +1,32 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "glass_header_nqFBQW": {
+      "type": "glass-header",
+      "name": "Glassmorphism Header",
+      "settings": {
+        "logo": "shopify://shop_images/p.png",
+        "scrolled_logo": "shopify://shop_images/o.png",
+        "logo_width": 100,
+        "menu": "customer-account-main-menu",
+        "sticky_enabled": true,
+        "blur_intensity": 12,
+        "color_scheme": "scheme-1",
+        "scrolled_state_text_color": "#242833"
+      }
+    }
+  },
+  "order": [
+    "glass_header_nqFBQW"
+  ]
+}

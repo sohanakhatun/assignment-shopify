@@ -1,0 +1,191 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "judge_me_reviews_preview_badge_KP66U7": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "share",
+        "judge_me_reviews_preview_badge_KP66U7"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "enable_sticky_atc": true,
+        "color_scheme": "scheme-2",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 100,
+        "padding_bottom": 12
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "adaptive_feature_grid_JkWAaW": {
+      "type": "adaptive-feature-grid",
+      "blocks": {
+        "feature_DL63Gw": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/person-fishing-on-the-beach-is-silhouetted-at-sunset.jpg",
+            "image_alignment": "left",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 24,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 16,
+            "center_text": true
+          }
+        },
+        "feature_VgKMnq": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/welcome-to-my-business.jpg",
+            "image_alignment": "right",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 24,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 16,
+            "center_text": true
+          }
+        },
+        "feature_DKerYY": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/welcome-to-my-business.jpg",
+            "image_alignment": "left",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 24,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 16,
+            "center_text": true
+          }
+        },
+        "feature_TfzdDE": {
+          "type": "feature",
+          "settings": {
+            "image": "shopify://shop_images/beautiful-day-at-the-beach.jpg",
+            "image_alignment": "right",
+            "heading": "Feature heading",
+            "heading_font_size_desktop": 28,
+            "heading_font_size_mobile": 24,
+            "description": "Crafted with the finest materials to ensure lasting durability and exceptional performance.",
+            "description_font_size_desktop": 16,
+            "description_font_size_mobile": 16,
+            "center_text": true
+          }
+        }
+      },
+      "block_order": [
+        "feature_DL63Gw",
+        "feature_VgKMnq",
+        "feature_DKerYY",
+        "feature_TfzdDE"
+      ],
+      "name": "Adaptive Feature Grid",
+      "settings": {
+        "columns_desktop": 1,
+        "remove_gap": true,
+        "mobile_layout": "one",
+        "mobile_carousel": true,
+        "show_arrows": true,
+        "color_scheme": "scheme-2"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products",
+    "adaptive_feature_grid_JkWAaW"
+  ]
+}
